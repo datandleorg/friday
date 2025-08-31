@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friday Audio Visualizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="visualizer-container">
+            <canvas id="visualizer" width="800" height="800"></canvas>
+        </div>
+        
+        <div class="transcription-container">
+            <div id="loader" class="loader"></div>
+            <div id="transcriptionText" class="transcription-text"></div>
+            <button id="resetButton" class="reset-button" style="display: none;">🔄 Reset System</button>
+        </div>
+    </div>
+    
+    <script src="renderer.js"></script>
+</body>
+</html>
